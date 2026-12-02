@@ -1,9 +1,9 @@
 "week","team_roster_id","Team","team_win_pct","opponent_roster_id","Opponent","opponent_win_pct"
-1,4,"Elijah Sartin",0.5,6,"Neal Adams",0.5
+1,4,"Elijah Sartin",0.508,6,"Neal Adams",0.492
 1,1,"KING COMMISH",0.384,7,"Jack Huff",0.616
-1,3,"Kellen McHugh",0.612,8,"Tommy Pack",0.388
-1,9,"Gabe Lewitt",0.224,10,"Colin Kelly",0.776
-1,11,"Will Allemang",0.344,12,"Ethan Purdy",0.656
-1,2,"Gus Buck",0.256,13,"Bryan Birk",0.744
+1,3,"Kellen McHugh",0.7,8,"Tommy Pack",0.3
+1,9,"Gabe Lewitt",0.192,10,"Colin Kelly",0.808
+1,11,"Will Allemang",0.364,12,"Ethan Purdy",0.636
+1,2,"Gus Buck",0.152,13,"Bryan Birk",0.848
 1,5,"Ethan Thimme",0.048,15,"Jon Michael Gaudin",0.952
-1,14,"Connor Helgeson",0.268,16,"Caleb Garcia",0.732
+1,14,"Connor Helgeson",0.212,16,"Caleb Garcia",0.788
